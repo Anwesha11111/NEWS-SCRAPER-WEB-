@@ -18,7 +18,7 @@ A simple Node.js web scraper that extracts headlines from news websites and save
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/news-scraper.git
+   git clone https://github.com/Anwesha11111/news-scraper.git
    ```
 2. Navigate to the project folder:
    ```bash
